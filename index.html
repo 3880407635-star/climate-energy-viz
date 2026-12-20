@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国能源结构变化与碳排放趋势 | Climate &amp; Energy Viz</title>
+<style>
+  body{margin:0;background:#faf8f3;color:#26241f;font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;line-height:1.75}
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 64px}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:.5px}
+  .sub{color:#6f6a5e;margin:0 0 8px}
+  h2{font-size:21px;margin:44px 0 14px;border-left:4px solid #2e7d5b;padding-left:12px}
+  h3{font-size:16px;margin:0 0 4px}
+  .card{background:#fff;border:1px solid #e6e1d5;border-radius:12px;padding:22px 24px;margin:18px 0}
+  .src{color:#8a8578;font-size:13px;margin-top:8px}
+  .judge{display:grid;gap:14px}
+  .judge .card{margin:0}
+  .num{display:inline-block;background:#2e7d5b;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-size:14px;margin-right:8px}
+  svg{width:100%;height:auto;display:block}
+  svg text{font-family:inherit}
+  .axis{font-size:12px;fill:#8a8578}
+  .lab{font-size:14px;fill:#26241f}
+  .val{font-size:17px;font-weight:700;fill:#26241f}
+  .big{font-size:34px;font-weight:700;fill:#b0483e}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{border-bottom:1px solid #e6e1d5;padding:8px 10px;text-align:left}
+  th{background:#f3efe4}
+  ul{padding-left:20px} li{margin:6px 0}
+  footer{color:#8a8578;font-size:13px;margin-top:48px;border-top:1px solid #e6e1d5;padding-top:16px}
+  a{color:#2e7d5b}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>中国能源结构变化与碳排放趋势</h1>
+  <p class="sub">China's Energy Transition and CO₂ Emissions — 学生气候研究可视化作品集</p>
+  <p>当一个国家的能源结构从煤炭转向风电、光伏等清洁能源时，碳排放会怎样变化？中国是观察这个问题的最佳样本——它同时是全球最大的碳排放国和最大的清洁能源建设国。本页所有数字均来自公开机构发布并注明来源，原始数据见仓库 <code>data/</code> 目录的 CSV 文件。</p>
+
+  <h2>三个关键判断</h2>
+  <div class="judge">
+    <div class="card"><h3><span class="num">1</span>清洁能源增长已经开始压低排放，但还不稳定</h3>
+    <p>2025 年第一季度中国 CO₂ 排放同比下降 1.6%，且首次主要由清洁能源发电增长驱动、而非经济放缓；当时电力需求仍在增长，新增风电、光伏和核电足以覆盖需求增量并削减煤电出力（Carbon Brief / CREA）。</p></div>
+    <div class="card"><h3><span class="num">2</span>结构在变，存量仍大</h3>
+    <p>2024 年风电和光伏已占发电量的 18%，是 2020 年的两倍（Ember）；但同年能源相关 CO₂ 排放仍同比增长约 0.4%，高温用电与工业增长抵消了部分减排效果（IEA）。占比翻倍和总量微增可以同时发生——分母也在长。</p></div>
+    <div class="card"><h3><span class="num">3</span>排放可能正在见顶，但煤电扩张是最大变量</h3>
+    <p>多家机构判断中国 CO₂ 排放已接近或达到峰值；与此同时 2024 年煤电建设规模创十年新高，风光装机提前六年超过 1,200 GW 目标（Climate Action Tracker）。两个趋势谁跑得更快，决定排放是平台期还是持续下降。</p></div>
+  </div>
+
+  <h2>图 1 · 风电+光伏发电量占比：四年翻倍</h2>
+  <div class="card"><svg viewBox="0 0 520 300" role="img"><line x1="60" y1="250" x2="500" y2="250" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="254" text-anchor="end" class="axis">0%</text><line x1="60" y1="145" x2="500" y2="145" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="149" text-anchor="end" class="axis">10%</text><line x1="60" y1="40" x2="500" y2="40" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="44" text-anchor="end" class="axis">20%</text><rect x="125" y="156" width="110" height="94" rx="4" fill="#2e7d5b"/><text x="180" y="146" text-anchor="middle" class="val">9%</text><text x="180" y="274" text-anchor="middle" class="lab">2020 年</text><rect x="325" y="61" width="110" height="189" rx="4" fill="#2e7d5b"/><text x="380" y="51" text-anchor="middle" class="val">18%</text><text x="380" y="274" text-anchor="middle" class="lab">2024 年</text><line x1="60" y1="250" x2="500" y2="250" stroke="#9a958a" stroke-width="1.5"/></svg>
+  <p class="src">数据来源：Ember（2020 年 9%，2024 年 18%）。占比指风电与光伏发电量占总发电量的比例，非装机容量占比。</p></div>
+
+  <h2>图 2 · 排放增速转负：拐点信号出现</h2>
+  <div class="card"><svg viewBox="0 0 520 300" role="img"><line x1="60" y1="340" x2="500" y2="340" stroke="#e3e0d8"/><text x="52" y="344" text-anchor="end" class="axis">-2%</text><line x1="60" y1="245" x2="500" y2="245" stroke="#e3e0d8"/><text x="52" y="249" text-anchor="end" class="axis">-1%</text><line x1="60" y1="150" x2="500" y2="150" stroke="#e3e0d8"/><text x="52" y="154" text-anchor="end" class="axis">0</text><line x1="60" y1="55" x2="500" y2="55" stroke="#e3e0d8"/><text x="52" y="59" text-anchor="end" class="axis">+1%</text><rect x="170" y="112" width="110" height="38" rx="4" fill="#b0483e"/><text x="225" y="102" text-anchor="middle" class="val">约 +0.4%</text><text x="225" y="292" text-anchor="middle" class="lab">2024 年全年</text><rect x="330" y="150" width="110" height="152" rx="4" fill="#2e7d5b"/><text x="385" y="324" text-anchor="middle" class="val">-1.6%</text><text x="385" y="292" text-anchor="middle" class="lab">2025 年第一季度</text><line x1="60" y1="150" x2="500" y2="150" stroke="#9a958a" stroke-width="1.5"/></svg>
+  <p class="src">数据来源：IEA（2024 年全年能源相关 CO₂ 约 +0.4%）；Carbon Brief / CREA（2025 年第一季度 CO₂ 同比 -1.6%）。两个时期口径不同（全年 vs 季度），对比用于显示增速方向变化，不宜直接做幅度推断。</p></div>
+
+  <h2>图 3 · 中国在全球排放中的位置</h2>
+  <div class="card"><svg viewBox="0 0 520 300" role="img"><circle cx="170" cy="150" r="105" fill="none" stroke="#d8d3c8" stroke-width="42"/><circle cx="170" cy="150" r="105" fill="none" stroke="#b0483e" stroke-width="42" stroke-dasharray="209.8 449.9" transform="rotate(-90 170 150)"/><text x="170" y="148" text-anchor="middle" class="big">31.8%</text><text x="170" y="174" text-anchor="middle" class="lab">中国占全球</text><rect x="330" y="105" width="16" height="16" fill="#b0483e"/><text x="354" y="118" class="lab">中国 约 31.8%</text><rect x="330" y="140" width="16" height="16" fill="#d8d3c8"/><text x="354" y="153" class="lab">其他国家和地区合计 约 68.2%</text><text x="330" y="195" class="axis">中国 CO₂ 排放量约 124 亿吨（2025）</text><text x="330" y="218" class="axis">人均排放 8.77 吨（2025）</text></svg>
+  <p class="src">数据来源：Our World in Data（2025 年中国 CO₂ 排放约 124 亿吨，占全球约 31.8%，人均 8.77 吨）。"其他国家和地区合计"为 100% 减去中国份额的算术推导。</p></div>
+
+  <h2>图 4 · 风光装机提前六年超过目标</h2>
+  <div class="card"><svg viewBox="0 0 520 300" role="img"><line x1="60" y1="250" x2="500" y2="250" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="254" text-anchor="end" class="axis">0</text><line x1="60" y1="145" x2="500" y2="145" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="149" text-anchor="end" class="axis">800</text><line x1="60" y1="40" x2="500" y2="40" stroke="#e3e0d8" stroke-width="1"/><text x="52" y="44" text-anchor="end" class="axis">1600</text><rect x="125" y="92" width="110" height="158" rx="4" fill="#d97b2f"/><text x="180" y="82" text-anchor="middle" class="val">1,200 GW</text><text x="180" y="274" text-anchor="middle" class="lab">2030 年目标</text><rect x="325" y="66" width="110" height="184" rx="4" fill="#d97b2f"/><text x="380" y="56" text-anchor="middle" class="val">超过 1,400 GW</text><text x="380" y="274" text-anchor="middle" class="lab">2024 年实际</text><line x1="60" y1="250" x2="500" y2="250" stroke="#9a958a" stroke-width="1.5"/></svg>
+  <p class="src">数据来源：Climate Action Tracker（2024 年风光装机超过 1,400 GW，提前六年超过 1,200 GW 目标；图中 1,400 为下限值）。注意装机容量 ≠ 发电量，见下方概念辨析。</p></div>
+
+  <h2>关键数字速览</h2>
+  <div class="card"><table>
+    <tr><th>指标</th><th>数字</th><th>来源</th></tr>
+    <tr><td>中国 CO₂ 排放量（2025）</td><td>约 124 亿吨，占全球约 31.8%</td><td>Our World in Data</td></tr>
+    <tr><td>人均 CO₂ 排放（2025）</td><td>8.77 吨</td><td>Our World in Data</td></tr>
+    <tr><td>风电+光伏发电量占比（2024）</td><td>18%，为 2020 年的两倍</td><td>Ember</td></tr>
+    <tr><td>能源相关 CO₂ 增速（2024）</td><td>约 +0.4%</td><td>IEA</td></tr>
+    <tr><td>CO₂ 排放变化（2025 年一季度）</td><td>同比 -1.6%</td><td>Carbon Brief / CREA</td></tr>
+    <tr><td>风光装机（2024）</td><td>超过 1,400 GW，提前六年达标</td><td>Climate Action Tracker</td></tr>
+  </table></div>
+
+  <h2>概念辨析（读数据前先看）</h2>
+  <div class="card"><ul>
+    <li><strong>装机容量 ≠ 发电量</strong>：光伏装机大，但利用小时数低于煤电，占比要看发电量。"装机超过煤电"不等于"发电量超过煤电"。</li>
+    <li><strong>电力结构 ≠ 能源结构</strong>：电力只是能源消费的一部分，交通燃油、工业用热、建筑供暖要单独看。</li>
+    <li><strong>CO₂ ≠ 温室气体总量</strong>：还有甲烷、氧化亚氮等气体，换算口径（CO₂e）不同，数字不可直接比较。</li>
+    <li><strong>达峰 ≠ 下降</strong>：达峰是"不再创新高"，之后可能是平台期、缓慢下降或陡峭下降。</li>
+    <li><strong>强度目标 ≠ 总量目标</strong>：单位 GDP 碳排放下降时，总量仍可能上升。</li>
+    <li><strong>领土排放 ≠ 消费排放</strong>：按生产地与按消费地统计结果不同，国际比较要注明口径。</li>
+  </ul></div>
+
+  <h2>研究问题与后续计划</h2>
+  <div class="card"><ul>
+    <li>归因：2025 年排放下降中，清洁能源、经济结构与天气各贡献多少？（Kaya 恒等式拆解）</li>
+    <li>反弹：新增煤电是"保供"还是锁定未来排放？（煤电利用小时数）</li>
+    <li>消纳：弃风弃光与电网灵活性会否成为减排瓶颈？</li>
+    <li>后续：接入完整时间序列、国际达峰路径比较、数据更新脚本化。</li>
+  </ul></div>
+
+  <footer>
+    数据来源：Our World in Data、Ember、IEA、Carbon Brief / CREA、Climate Action Tracker、IPCC AR6。数字口径以各机构最新发布为准，请回溯原文核对。本页为单文件页面（内嵌 CSS/SVG，无外部依赖），离线可打开。作者为一名关注气候科学的学生研究者。
+  </footer>
+</div>
+<script>
+  // 轻量交互：点击图表卡片高亮边框（无外部依赖）
+  document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.card').forEach(function(x){x.style.borderColor='#e6e1d5';});
+      c.style.borderColor='#2e7d5b';
+    });
+  });
+</script>
+</body>
+</html>
