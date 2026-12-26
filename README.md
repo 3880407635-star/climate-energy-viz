@@ -34,13 +34,14 @@
 
 ## 如何查看
 
-- **可视化页面**：直接用浏览器打开 [`index.html`](index.html)（单文件、内嵌 CSS/JS/SVG，无外部依赖，离线可开）。含 4 个图表、三个关键判断与概念辨析。
+- **可视化页面**：直接用浏览器打开 [`index.html`](index.html)（单文件、内嵌 CSS/JS/SVG，无外部依赖，离线可开）。含 5 个图表、三个关键判断与概念辨析。
 - **原始数据**：[`data/`](data/) 目录下的 CSV 文件，每行含指标、数值、单位、年份与来源：
   - `key_indicators.csv` — 全部关键指标汇总
   - `wind_solar_share.csv` — 风电+光伏发电量占比（2020 / 2024）
   - `emissions_change.csv` — CO₂ 排放同比变化（2024 全年 / 2025 年一季度）
   - `global_share.csv` — 中国 CO₂ 排放全球份额（2025）
   - `capacity_vs_target.csv` — 风光装机与 1,200 GW 目标对比（2024）
+  - `per_capita_comparison.csv` — 人均 CO₂ 排放国际对比（2025，美国/中国/欧盟/全球/印度）
 
 ## 概念辨析（读数据前先看）
 
